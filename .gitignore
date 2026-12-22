@@ -1,0 +1,35 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated Local Data & Artifacts (reproducible via initialization)
+data/database/*.db
+data/database/*.db-shm
+data/database/*.db-wal
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/reports/*.pdf
+data/reports/*.md
+!data/reports/.gitkeep
+data/documents/*.pdf
+!data/documents/.gitkeep
+
+# Logs & OS Files
+logs/
+*.log
+.DS_Store
+Thumbs.db
